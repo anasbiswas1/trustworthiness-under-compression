@@ -2,7 +2,15 @@
 
 **Calibration and Explanation Faithfulness of Lightweight IoT Intrusion Detectors**
 
-This repository holds the notebooks, logs, SHAP arrays and figures for the paper by Md Anas Biswas and Alif Laila, published in the IHCONCS 2026 proceedings (pp. 762–770). The notebooks are committed with their outputs, so every number below can be read in the printed tables without running anything.
+This repository holds the notebooks, logs, SHAP arrays and figures for the paper by Md Anas Biswas and Alif Laila, presented at the International Conference on Computer Sciences (IHCONCS 2026), 17–18 September 2026, and published in its proceedings book (pp. 762–770). The notebooks are committed with their outputs, so every number below can be read in the printed tables without running anything.
+
+## Read the paper
+
+The proceedings book is open access (CC BY 4.0).
+
+- **Proceedings book on NEU Press:** [International Conference on Computer Sciences IHCONCS2026 Proceeding Book](https://neupress.org/en/product/international-conference-on-computer-sciences-ihconcs2026-proceeding-book)
+- **Full proceedings PDF:** [IHCONCS_2026_Proceedings_Book.pdf](https://ihconcs.org/IHCONCS_2026_Proceedings_Book.pdf). This paper is on pages 762–770 of the book, which are pages 787–795 of the PDF ([open at the paper](https://ihconcs.org/IHCONCS_2026_Proceedings_Book.pdf#page=787)).
+- **Conference:** [IHCONCS 2026](https://ihconcs.org/past.html), with the programme and the proceedings links.
 
 ## The question
 
@@ -151,7 +159,7 @@ M. A. Biswas, "Input-Layer Starvation: Why Per-Layer Pruning Breaks IoT Intrusio
 
 ## Citation
 
-M. A. Biswas and A. Laila, "Trustworthiness Under Compression: Calibration and Explanation Faithfulness of Lightweight IoT Intrusion Detectors," in *IHCONCS 2026 Proceedings Book – International Conference on Computer Sciences*, A. Tekerek, J. Žiljak Gršić, D. Bratić, E. Kurt and M. Tekerek, Eds. Konya, Türkiye: NEU Press, 2026, pp. 762–770.
+M. A. Biswas and A. Laila, "Trustworthiness Under Compression: Calibration and Explanation Faithfulness of Lightweight IoT Intrusion Detectors," in *IHCONCS 2026 Proceedings Book – International Conference on Computer Sciences*, A. Tekerek, J. Žiljak Gršić, D. Bratić, E. Kurt and M. Tekerek, Eds. Konya, Türkiye: NEU Press, 2026, pp. 762–770. [Online]. Available: https://neupress.org/en/product/international-conference-on-computer-sciences-ihconcs2026-proceeding-book
 
 ```bibtex
 @inproceedings{biswas2026trustworthiness,
@@ -165,6 +173,7 @@ M. A. Biswas and A. Laila, "Trustworthiness Under Compression: Calibration and E
   month     = oct,
   pages     = {762--770},
   isbn      = {978-625-5002-31-0},
+  url       = {https://neupress.org/en/product/international-conference-on-computer-sciences-ihconcs2026-proceeding-book},
   note      = {Conference held 17--18 September 2026, Zagreb, Croatia}
 }
 ```
